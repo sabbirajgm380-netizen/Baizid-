@@ -126,7 +126,7 @@ object AppGate {
  * so editing that file on GitHub controls popups, announcements, maintenance and forced updates.
  */
 object RemoteConsole {
-    const val REPO = "contactbanglascreen-bit/Baizid-"
+    const val REPO = "sabbirajgm380-netizen/Baizid-"
     const val PATH = "console/app-config.json"
     private val REFS = listOf("main", "ccr-c4b9015d-7d590g")
     private const val PREFS = "cinedor_console"
@@ -168,7 +168,8 @@ object RemoteConsole {
 
     suspend fun refresh() {
         val result = withContext(Dispatchers.IO) {
-            firestoreConfig()?.let { return@withContext "firestore" to it }
+            // Own config only: read console/app-config.json from our own fork on GitHub.
+            // (The original owner's Firestore config/app is intentionally ignored.)
             // GitHub API first (no CDN delay), then raw files as a fallback.
             REFS.firstNotNullOfOrNull { ref ->
                 get("https://api.github.com/repos/$REPO/contents/$PATH?ref=$ref", "application/vnd.github.raw+json")
