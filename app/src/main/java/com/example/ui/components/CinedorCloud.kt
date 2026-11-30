@@ -36,8 +36,8 @@ data class FeedbackItem(
  */
 object CinedorCloud {
     private const val TAG = "CinedorCloud"
-    private const val PROJECT = "cinedor-60aac"
-    private const val API_KEY = "AIzaSyCddEpMsakf5vHeLlHuJLMPUCC50uTYOpY"
+    private const val PROJECT = "sabbir-stream"
+    private const val API_KEY = "AIzaSyBoiz1AXudFQ8BrSTUv7oh0YJN9wvd7S1w"
     private const val PREFS = "cinedor_cloud"
     private const val DOCS = "https://firestore.googleapis.com/v1/projects/$PROJECT/databases/(default)/documents"
 
