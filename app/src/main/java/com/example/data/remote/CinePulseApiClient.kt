@@ -56,7 +56,7 @@ class CinePulseApiClient(
 ) {
     companion object {
         private const val TAG = "CinedorHybrid"
-        const val BASE_URL = "https://inepulse-edge.siamvai9474737.workers.dev"
+        const val BASE_URL = "https://cineora-cinepulse.cineora.workers.dev"
         private const val PLACEHOLDER_KEY = "YOUR_CINEPULSE_API_KEY"
         private const val CACHE_TTL_MS = 180_000L
     }
