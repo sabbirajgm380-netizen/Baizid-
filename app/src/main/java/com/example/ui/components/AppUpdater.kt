@@ -72,7 +72,7 @@ data class AppUpdateInfo(
  */
 object AppUpdater {
     private const val LATEST_URL =
-        "https://api.github.com/repos/contactbanglascreen-bit/Baizid-/releases/latest"
+        "https://api.github.com/repos/sabbirajgm380-netizen/Baizid-/releases/latest"
 
     /** Set when the user taps "Later", so we don't ask again until the next app start. */
     var dismissedThisSession by mutableStateOf(false)
