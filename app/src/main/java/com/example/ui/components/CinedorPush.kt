@@ -30,12 +30,12 @@ object CinedorPush {
     const val TOPIC_ALL = "all"
     private const val TAG = "CinedorPush"
 
-    // Firebase project "cinedor-60aac". Used when the app has no google-services.json resource.
-    private const val PROJECT_ID = "cinedor-60aac"
-    private const val APP_ID = "1:337658275844:android:b228fc4737bc8acaf8ed51"
-    private const val API_KEY = "AIzaSyCddEpMsakf5vHeLlHuJLMPUCC50uTYOpY"
-    private const val SENDER_ID = "337658275844"
-    private const val STORAGE_BUCKET = "cinedor-60aac.firebasestorage.app"
+    // Firebase project "sabbir-stream". Used when the app has no google-services.json resource.
+    private const val PROJECT_ID = "sabbir-stream"
+    private const val APP_ID = "1:994245168894:android:b5516451f99ce128f65faf"
+    private const val API_KEY = "AIzaSyBoiz1AXudFQ8BrSTUv7oh0YJN9wvd7S1w"
+    private const val SENDER_ID = "994245168894"
+    private const val STORAGE_BUCKET = "sabbir-stream.firebasestorage.app"
 
     fun ensureFirebase(context: Context): Boolean = runCatching {
         if (FirebaseApp.getApps(context).isEmpty()) {
