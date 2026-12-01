@@ -90,7 +90,7 @@ data class AiMessage(val fromUser: Boolean, val text: String, val items: List<Me
  * titles up in Cinedor's own catalog, so every suggestion is something you can actually watch.
  */
 object CinedorAi {
-    private const val DEFAULT_URL = "https://fragrant-dust-19c9.khanbhai19u.workers.dev/ai"
+    private const val DEFAULT_URL = "https://cineora-ai.cineora.workers.dev/ai"
 
     /** True while the chat is on screen (the bottom navigation bar hides). */
     var isOpen by mutableStateOf(false)
