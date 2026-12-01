@@ -2,11 +2,11 @@
 <resources>
 
     <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.NoActionBar">
-        <item name="android:windowBackground">@color/cinedor_icon_bg</item>
+        <item name="android:windowBackground">@color/cineora_icon_bg</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
-        <!-- Android 12+ system splash: new Cinedor logo on black -->
-        <item name="android:windowSplashScreenBackground">@color/cinedor_icon_bg</item>
+        <!-- Android 12+ system splash: new Cineora logo on black -->
+        <item name="android:windowSplashScreenBackground">@color/cineora_icon_bg</item>
         <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_logo_fg</item>
     </style>
 </resources>

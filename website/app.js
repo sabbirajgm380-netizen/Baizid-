@@ -1,4 +1,4 @@
-// Cinedor website — liquid glass edition
+// Cineora website — liquid glass edition
 (function () {
   "use strict";
   const REPO = "sabbirajgm380-netizen/Baizid-";
@@ -27,8 +27,8 @@
     qr_t: "কম্পিউটারে আছেন?", qr_s: "ফোন দিয়ে স্ক্যান করুন",
     f1t: "নতুন এপিসোড এসেছে", f1s: "এখনই দেখতে চাপুন", f2t: "ডাউনলোড হয়েছে · 1080p", f2s: "অফলাইনে দেখার জন্য রেডি",
     st1: "আল্ট্রা HD", st2: "ভাষা", st3: "সাবটাইটেল", st4: "ফ্রি",
-    tr_k: "এই সপ্তাহে", tr_h: "Cinedor এর টপ ১০",
-    fe_k: "কেন Cinedor", fe_h: "দেখার মজার জন্য যা যা দরকার, সব আছে",
+    tr_k: "এই সপ্তাহে", tr_h: "Cineora এর টপ ১০",
+    fe_k: "কেন Cineora", fe_h: "দেখার মজার জন্য যা যা দরকার, সব আছে",
     b1t: "স্মুথ ভিডিও প্লেয়ার", b1p: "4K পর্যন্ত কোয়ালিটি, স্লো নেটে নিজে কোয়ালিটি ঠিক করে, যেখানে থেমেছিলেন সেখান থেকে চালু, জুম আর এক লাইনের সাবটাইটেল।",
     b1sub: "ভোর হওয়ার আগেই আমি পৌঁছে যাব।",
     b2t: "সব ভাষা", b2p: "ভাষা দিয়ে খুঁজুন — বাংলা, হিন্দি, ইংলিশ, কোরিয়ান আরও অনেক।",
@@ -40,21 +40,21 @@
     b8t: "My List আর রিজিউম", b8p: "পরে দেখার জন্য সেভ করুন, আর যেখানে থেমেছিলেন সেখান থেকেই আবার দেখুন।",
     b9t: "Premium, কোনো বিজ্ঞাপন নেই", b9p: "ফ্রিতে দেখুন। কোড দিয়ে Premium নিলে সব বিজ্ঞাপন বন্ধ।",
     dv_k: "Android এর জন্য তৈরি", dv_h: "ফোন হোক বা ট্যাব — একদম ঠিকঠাক",
-    dv_p: "Cinedor যেকোনো স্ক্রিনে সুন্দর মানিয়ে যায়। হালকা অ্যাপ, আর আপডেট হয় অ্যাপের ভিতর থেকেই।",
+    dv_p: "Cineora যেকোনো স্ক্রিনে সুন্দর মানিয়ে যায়। হালকা অ্যাপ, আর আপডেট হয় অ্যাপের ভিতর থেকেই।",
     dv1: "ফোন", dv2: "ট্যাবলেট", dv2s: "বড় স্ক্রিনের লেআউট", dv3: "টিভিতে কাস্ট", dv3s: "বড় পর্দায় দেখুন",
-    in_k: "মাত্র ১ মিনিট", in_h: "কিভাবে ইনস্টল করবেন", in_p: "Cinedor এই ওয়েবসাইট থেকে ইনস্টল করতে হয়, Play Store থেকে না।",
+    in_k: "মাত্র ১ মিনিট", in_h: "কিভাবে ইনস্টল করবেন", in_p: "Cineora এই ওয়েবসাইট থেকে ইনস্টল করতে হয়, Play Store থেকে না।",
     s1t: "ডাউনলোড", s1p: "ডাউনলোড বাটনে চাপুন। APK ফাইলটা ছোট আর নিরাপদ।",
     s2t: "ইনস্টলের অনুমতি", s2p: "ফাইলটা খুলুন। জিজ্ঞেস করলে Settings চেপে “Allow from this source” চালু করুন।",
     s3t: "উপভোগ করুন", s3p: "Install চাপুন, তারপর Open। নতুন ভার্সন অ্যাপের ভিতর থেকেই আপডেট হবে।",
     fq_k: "প্রশ্ন", fq_h: "সাধারণ প্রশ্ন",
-    q1: "Cinedor কি ফ্রি?", a1: "হ্যাঁ, ফ্রিতে দেখতে পারবেন। চাইলে Premium নিয়ে বিজ্ঞাপন বন্ধ করতে পারেন।",
-    q2: "ইনস্টল করা কি নিরাপদ?", a2: "শুধু এই ওয়েবসাইট থেকে Cinedor ডাউনলোড করুন। অ্যাপ নিজে চেক করে এটা অফিসিয়াল কিনা, আর নিরাপদে আপডেট হয়।",
+    q1: "Cineora কি ফ্রি?", a1: "হ্যাঁ, ফ্রিতে দেখতে পারবেন। চাইলে Premium নিয়ে বিজ্ঞাপন বন্ধ করতে পারেন।",
+    q2: "ইনস্টল করা কি নিরাপদ?", a2: "শুধু এই ওয়েবসাইট থেকে Cineora ডাউনলোড করুন। অ্যাপ নিজে চেক করে এটা অফিসিয়াল কিনা, আর নিরাপদে আপডেট হয়।",
     q3: "কোন কোন ডিভাইসে চলে?", a3: "Android 7.0 বা নতুন যেকোনো ফোন আর ট্যাবলেটে। iPhone এ এখনো চলে না।",
     q4: "Android “blocked” বলছে — কী করব?", a4: "Play Store এর বাইরের অ্যাপে এটা স্বাভাবিক। Settings চেপে ব্রাউজার থেকে ইনস্টলের অনুমতি দিন, তারপর ফিরে এসে Install চাপুন।",
-    q5: "কিভাবে আপডেট করব?", a5: "নতুন ভার্সন আসলে Cinedor এ Update উইন্ডো আসবে। Update now চাপুন — ডাউনলোড আর My List থেকে যাবে।",
-    q6: "সমস্যা হলে কোথায় জানাব?", a6: "Cinedor খুলে Me → Feedback এ লিখুন। আমরা সেখানেই উত্তর দিই আর ঠিক হলে জানিয়ে দিই।",
+    q5: "কিভাবে আপডেট করব?", a5: "নতুন ভার্সন আসলে Cineora এ Update উইন্ডো আসবে। Update now চাপুন — ডাউনলোড আর My List থেকে যাবে।",
+    q6: "সমস্যা হলে কোথায় জানাব?", a6: "Cineora খুলে Me → Feedback এ লিখুন। আমরা সেখানেই উত্তর দিই আর ঠিক হলে জানিয়ে দিই।",
     fn_h: "দেখা শুরু করতে রেডি?", fn_p: "ফ্রি, দ্রুত আর প্রতি সপ্তাহে আপডেট।", fn_b: "APK ডাউনলোড",
-    legal: "Cinedor কোনো ফাইল হোস্ট করে না। নাম আর পোস্টার তাদের মালিকদের।",
+    legal: "Cineora কোনো ফাইল হোস্ট করে না। নাম আর পোস্টার তাদের মালিকদের।",
   };
 
   const EN = {};
@@ -63,9 +63,9 @@
     const dict = lang === "bn" ? BN : EN;
     document.documentElement.lang = lang;
     $$("[data-i18n]").forEach((el) => { const v = dict[el.dataset.i18n]; if (v != null) el.innerHTML = v; });
-    store.set("cinedor-lang", lang);
+    store.set("cineora-lang", lang);
   }
-  const saved = store.get("cinedor-lang");
+  const saved = store.get("cineora-lang");
   const start = saved || ((navigator.language || "").toLowerCase().startsWith("bn") ? "bn" : "en");
   if (start === "bn") setLang("bn"); else document.documentElement.lang = "en";
   $("#lang").addEventListener("click", () => setLang(document.documentElement.lang === "bn" ? "en" : "bn"));
@@ -76,7 +76,7 @@
   function setDownload(url) {
     $$("a[data-download]").forEach((a) => {
       a.href = url;
-      if (/\.apk$/i.test(url)) a.setAttribute("download", "Cinedor.apk");
+      if (/\.apk$/i.test(url)) a.setAttribute("download", "Cineora.apk");
     });
   }
   setDownload(FALLBACK);
@@ -85,7 +85,7 @@
     .then((rel) => {
       const apk = (rel.assets || []).find((a) => /\.apk$/i.test(a.name));
       if (apk) setDownload(apk.browser_download_url);
-      const v = (rel.name || rel.tag_name || "").replace(/^Cinedor\s*/i, "").trim();
+      const v = (rel.name || rel.tag_name || "").replace(/^Cineora\s*/i, "").trim();
       if (v) {
         $$("[data-version]").forEach((el) => (el.textContent = v.startsWith("v") ? v : "v" + v));
         $$("[data-version-long]").forEach((el) => (el.textContent = "Version " + v.replace(/^v/, "")));

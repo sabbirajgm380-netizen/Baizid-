@@ -1,9 +1,9 @@
-# Cinedor R8 rules.
+# Cineora R8 rules.
 # Goal: make the APK small by removing unused LIBRARY code (icon packs, unused parts of
 # Firebase, Media3, OkHttp...). The app's own code is kept whole, so nothing that the app looks
 # up by name (JSON fields, Room entities, WebView bridges, notification layouts) can break.
 
--keep class com.example.** { *; }
+-keep class com.cineora.app.** { *; }
 -keepclassmembers class * {
     @android.webkit.JavascriptInterface <methods>;
 }

@@ -1,4 +1,4 @@
-package com.example
+package com.cineora.app
 
 import android.content.Context
 import android.net.ConnectivityManager

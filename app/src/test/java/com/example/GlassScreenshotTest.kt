@@ -1,4 +1,4 @@
-package com.example
+package com.cineora.app
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -20,21 +20,21 @@ import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performClick
 import androidx.test.core.app.ApplicationProvider
-import com.example.data.local.UserPreferences
-import com.example.data.model.HomeFeed
-import com.example.data.model.HomeSection
-import com.example.data.model.MediaCategoryType
-import com.example.data.model.MediaItem
-import com.example.ui.components.CinedorNavDestination
-import com.example.ui.components.CinedorPremium3DNavBar
-import com.example.ui.components.LiquidGlass
-import com.example.ui.components.glassBackground
-import com.example.ui.screens.HomeScreen
-import com.example.ui.theme.CinePulseTheme
-import com.example.ui.theme.CinedorPalettes
-import com.example.ui.theme.ThemeState
-import com.example.ui.viewmodel.HomeUiState
-import com.example.ui.viewmodel.UiState
+import com.cineora.app.data.local.UserPreferences
+import com.cineora.app.data.model.HomeFeed
+import com.cineora.app.data.model.HomeSection
+import com.cineora.app.data.model.MediaCategoryType
+import com.cineora.app.data.model.MediaItem
+import com.cineora.app.ui.components.CineoraNavDestination
+import com.cineora.app.ui.components.CineoraPremium3DNavBar
+import com.cineora.app.ui.components.LiquidGlass
+import com.cineora.app.ui.components.glassBackground
+import com.cineora.app.ui.screens.HomeScreen
+import com.cineora.app.ui.theme.CinePulseTheme
+import com.cineora.app.ui.theme.CineoraPalettes
+import com.cineora.app.ui.theme.ThemeState
+import com.cineora.app.ui.viewmodel.HomeUiState
+import com.cineora.app.ui.viewmodel.UiState
 import dev.chrisbanes.haze.HazeState
 import dev.chrisbanes.haze.hazeSource
 import java.io.File
@@ -87,7 +87,7 @@ class GlassScreenshotTest {
     private fun shot(paletteIndex: Int, name: String) {
         val ctx = ApplicationProvider.getApplicationContext<Context>()
         val dir = File(ctx.cacheDir, "posters").apply { mkdirs() }
-        ThemeState.current = CinedorPalettes[paletteIndex]
+        ThemeState.current = CineoraPalettes[paletteIndex]
         val feed = HomeFeed(
             banners = items(dir, 0, 5),
             trendingItems = items(dir, 5, 10),
@@ -113,8 +113,8 @@ class GlassScreenshotTest {
                                 onToggleReminder = {}, onSportsClick = {}, onRetry = {}
                             )
                         }
-                        CinedorPremium3DNavBar(
-                            currentDestination = CinedorNavDestination.HOME, shortsThumbUrl = null,
+                        CineoraPremium3DNavBar(
+                            currentDestination = CineoraNavDestination.HOME, shortsThumbUrl = null,
                             onSelectDestination = {}, modifier = Modifier.align(Alignment.BottomCenter)
                         )
                     }
@@ -147,13 +147,13 @@ class GlassScreenshotTest {
 
     @Test fun aiPage() {
         val ctx = ApplicationProvider.getApplicationContext<Context>()
-        ThemeState.current = CinedorPalettes[5]
+        ThemeState.current = CineoraPalettes[5]
         rule.mainClock.autoAdvance = false
         rule.setContent {
             CinePulseTheme {
                 Box(Modifier.fillMaxSize().then(Modifier).let { it }) {
                     Box(Modifier.fillMaxSize().then(Modifier.glassBackground())) {
-                        com.example.ui.components.CinedorAiScreen(onBack = {}, onSearch = { emptyList() }, onOpenMedia = {})
+                        com.cineora.app.ui.components.CineoraAiScreen(onBack = {}, onSearch = { emptyList() }, onOpenMedia = {})
                     }
                 }
             }
@@ -173,30 +173,30 @@ class GlassScreenshotTest {
 
     /** Typing a message and pressing Send must always end with a reply bubble (answer or error). */
     @Test fun aiSendShowsReply() {
-        ThemeState.current = CinedorPalettes[5]
+        ThemeState.current = CineoraPalettes[5]
         rule.setContent {
             CinePulseTheme {
-                com.example.ui.components.CinedorAiScreen(onBack = {}, onSearch = { emptyList() }, onOpenMedia = {})
+                com.cineora.app.ui.components.CineoraAiScreen(onBack = {}, onSearch = { emptyList() }, onOpenMedia = {})
             }
         }
         rule.onNode(androidx.compose.ui.test.hasSetTextAction()).performTextInput("Gopal Bhar")
         rule.onNodeWithContentDescription("Send").performClick()
         rule.waitUntil(timeoutMillis = 60_000) {
-            rule.onAllNodes(androidx.compose.ui.test.hasText("⚠️", substring = true) or androidx.compose.ui.test.hasText("এগুলো", substring = true) or androidx.compose.ui.test.hasText("Cinedor এ নেই", substring = true))
+            rule.onAllNodes(androidx.compose.ui.test.hasText("⚠️", substring = true) or androidx.compose.ui.test.hasText("এগুলো", substring = true) or androidx.compose.ui.test.hasText("Cineora এ নেই", substring = true))
                 .fetchSemanticsNodes().isNotEmpty()
         }
-        val texts = rule.onAllNodes(androidx.compose.ui.test.hasText("Cinedor", substring = true)).fetchSemanticsNodes()
+        val texts = rule.onAllNodes(androidx.compose.ui.test.hasText("Cineora", substring = true)).fetchSemanticsNodes()
             .map { it.config.toString().take(200) }
         println("REPLY $texts")
     }
 
     @Test fun mePage() {
         val ctx = ApplicationProvider.getApplicationContext<Context>()
-        ThemeState.current = CinedorPalettes[5]
+        ThemeState.current = CineoraPalettes[5]
         rule.mainClock.autoAdvance = false
         rule.setContent {
             CinePulseTheme {
-                com.example.ui.screens.MeHubScreen(
+                com.cineora.app.ui.screens.MeHubScreen(
                     preferences = UserPreferences(), watchlist = emptyList(), history = emptyList(),
                     onOpenMedia = {}, onResumeHistory = {}, onRemoveHistory = {}, onClearHistory = {},
                     onUpdateLanguage = {}, onUpdateSafeMode = {}
@@ -218,14 +218,14 @@ class GlassScreenshotTest {
 
     @Test fun tvPage() {
         val ctx = ApplicationProvider.getApplicationContext<Context>()
-        ThemeState.current = CinedorPalettes[0]
-        com.example.data.remote.TvHealth.enabled = false
-        val more = com.example.data.remote.TvChannels.parse(ctx.assets.open("tv_more.m3u").bufferedReader().readText())
+        ThemeState.current = CineoraPalettes[0]
+        com.cineora.app.data.remote.TvHealth.enabled = false
+        val more = com.cineora.app.data.remote.TvChannels.parse(ctx.assets.open("tv_more.m3u").bufferedReader().readText())
         println("UK CHANNELS ${more.size}: " + more.joinToString { it.name + "(" + it.group + "," + it.sources.size + ")" })
-        val channels = com.example.data.remote.TvChannels.parse(ctx.assets.open("tv_channels.m3u").bufferedReader().readText())
+        val channels = com.cineora.app.data.remote.TvChannels.parse(ctx.assets.open("tv_channels.m3u").bufferedReader().readText())
         println("TV CHANNELS ${channels.size}: " + channels.joinToString { it.name + "(" + it.group + "," + it.sources.size + ")" })
         rule.mainClock.autoAdvance = false
-        rule.setContent { CinePulseTheme { com.example.ui.screens.TvScreen(onPlay = {}) } }
+        rule.setContent { CinePulseTheme { com.cineora.app.ui.screens.TvScreen(onPlay = {}) } }
         repeat(30) { rule.mainClock.advanceTimeByFrame() }
         Thread.sleep(1500)
         repeat(10) { rule.mainClock.advanceTimeByFrame() }

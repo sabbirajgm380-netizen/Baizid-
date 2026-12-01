@@ -1,6 +1,6 @@
-package com.example
+package com.cineora.app
 
-import com.example.data.remote.TvChannels
+import com.cineora.app.data.remote.TvChannels
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test

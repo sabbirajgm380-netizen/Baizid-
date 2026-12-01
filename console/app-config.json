@@ -1,5 +1,5 @@
 {
-  "_help": "Cinedor Console: edit this file on GitHub and save. Every phone picks up the change the next time the app opens. Set enabled to true/false to turn things on/off. Change an 'id' to show a popup again to everyone.",
+  "_help": "Cineora Console: edit this file on GitHub and save. Every phone picks up the change the next time the app opens. Set enabled to true/false to turn things on/off. Change an 'id' to show a popup again to everyone.",
   "premium": {
     "enabled": false,
     "id": "premium-1",
@@ -19,19 +19,19 @@
   "announcement": {
     "enabled": false,
     "id": "notice-1",
-    "title": "Welcome to Cinedor",
+    "title": "Welcome to Cineora",
     "message": "New movies and series are added every day.",
     "buttonText": "OK",
     "buttonUrl": ""
   },
   "maintenance": {
     "enabled": false,
-    "message": "Cinedor is under maintenance. Please come back in a little while."
+    "message": "Cineora is under maintenance. Please come back in a little while."
   },
   "community": {
     "enabled": false,
     "id": "community-1",
-    "title": "🎉 Join the Cinedor family",
+    "title": "🎉 Join the Cineora family",
     "message": "Get new movies, updates and requests first on our channels.",
     "buttonText": "Join our Telegram channel",
     "buttonUrl": "",

@@ -3,7 +3,7 @@
 
     <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.NoActionBar">
         <!-- Dark window while the app starts, so the entry screen opens without a white flash -->
-        <item name="android:windowBackground">@color/cinedor_icon_bg</item>
+        <item name="android:windowBackground">@color/cineora_icon_bg</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
     </style>

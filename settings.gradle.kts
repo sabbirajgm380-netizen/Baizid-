@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "Cinedor"
+rootProject.name = "Cineora"
 
 include(":app")

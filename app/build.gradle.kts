@@ -9,17 +9,17 @@ plugins {
 }
 
 android {
-  namespace = "com.example"
+  namespace = "com.cineora.app"
   compileSdk { version = release(36) { minorApiLevel = 1 } }
 
   defaultConfig {
-    applicationId = "com.aistudio.cinepulse.kxmrvq"
+    applicationId = "com.cineora.app"
     minSdk = 24
     targetSdk = 36
-    // CI build number becomes the version, so every new APK is a newer update.
-    val ciBuild = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
-    versionCode = ciBuild
-    versionName = "1.0.$ciBuild"
+    // Cineora is a fresh app: first version is 1.0.
+    // Bump both together when the next version ships.
+    versionCode = 1
+    versionName = "1.0"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -129,7 +129,7 @@ dependencies {
   implementation("com.google.mlkit:translate:17.0.3")
   // Encrypted storage for the admin Console token
   implementation("androidx.security:security-crypto:1.0.0")
-  // Push notifications (FCM) sent from the Cinedor admin panel
+  // Push notifications (FCM) sent from the Cineora admin panel
   implementation("com.google.firebase:firebase-messaging:24.1.0")
   // implementation(libs.converter.moshi)
   // implementation(libs.firebase.ai)
