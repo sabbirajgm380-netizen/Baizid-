@@ -1,7 +1,7 @@
 // Cinedor website — liquid glass edition
 (function () {
   "use strict";
-  const REPO = "contactbanglascreen-bit/Baizid-";
+  const REPO = "sabbirajgm380-netizen/Baizid-";
   const RELEASES = "https://api.github.com/repos/" + REPO + "/releases/latest";
   const FALLBACK = "https://github.com/" + REPO + "/releases/latest";
   const TMDB = "https://api.themoviedb.org/3/trending/all/week?api_key=0f3b52750c24d9472b4c75f391984c80&page=";
