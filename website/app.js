@@ -4,7 +4,7 @@
   const REPO = "contactbanglascreen-bit/Baizid-";
   const RELEASES = "https://api.github.com/repos/" + REPO + "/releases/latest";
   const FALLBACK = "https://github.com/" + REPO + "/releases/latest";
-  const TMDB = "https://api.themoviedb.org/3/trending/all/week?api_key=17509a46d9802f1f5b73bf7b9d8bad7c&page=";
+  const TMDB = "https://api.themoviedb.org/3/trending/all/week?api_key=0f3b52750c24d9472b4c75f391984c80&page=";
   const IMG = "https://image.tmdb.org/t/p/";
   const CONFIG = "https://firestore.googleapis.com/v1/projects/sabbir-stream/databases/(default)/documents/config/app" +
     "?key=AIzaSyBoiz1AXudFQ8BrSTUv7oh0YJN9wvd7S1w";
