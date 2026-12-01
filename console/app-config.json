@@ -58,5 +58,6 @@
     "enabled": true,
     "title": "Audio & Dubs"
   },
-  "minVersionCode": 0
+  "minVersionCode": 0,
+  "server2Url": "https://cineora-server2.cineora.workers.dev"
 }
